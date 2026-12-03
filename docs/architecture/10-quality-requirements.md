@@ -17,12 +17,14 @@ Frame-rate, numerical latency budget, session duration, hardware baseline, OS su
 
 The scenarios above describe intended verification, not completed coverage. At
 planning time there is no executable Godot project, public application seam,
-test framework, standard test command, or CI workflow in this repository. The
-[BDD acceptance plan](../../tests/bdd/README.md) maps the issue criteria,
+test framework, standard test command, or CI workflow in this repository. A
+framework-neutral [test harness scaffold](../../tests/README.md) now separates
+planned automated scenarios, shared support, and manual checks. The [BDD
+acceptance plan](../../tests/bdd/README.md) maps the issue criteria,
 requirements, specification, and quality scenarios to proposed tests and manual
 gates. None of those scenarios has been run; in particular, AC-63-18 remains
 unmet. Implement runnable GDScript acceptance tests against the actual game once
 its public device-to-intent and session/UI paths exist, using the project's
 chosen runner and normal automated workflow. Godot 4 fits the documented stack;
 the test framework and CI command cannot be selected from existing conventions
-because none exist yet. Do not treat the plan as executable coverage.
+because none exist yet. Do not treat the scaffold or plan as executable coverage.

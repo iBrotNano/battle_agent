@@ -1,10 +1,12 @@
 # Issue #63: acceptance test plan
 
-Status: **planned, not implemented or passing**. The repository currently has no
-Godot project, game, public input/session/UI interface, test framework, or CI
-test command. These scenarios are not executable tests and do not satisfy
-AC-63-18. Once the application exposes its real interfaces, implement the
-scenarios in this directory using the project's Godot/GDScript test runner and
+Status: **harness scaffolded; scenarios planned, not implemented or passing**.
+The repository currently has no Godot project, game, public input/session/UI
+interface, test framework, or CI test command. These scenarios are not
+executable tests and do not satisfy AC-63-18. The intended directory roles are
+documented in [`../README.md`](../README.md). Once the application exposes its
+real interfaces and a runner is selected, implement scenarios in
+[`scenarios/`](scenarios/) using the project's Godot/GDScript test runner and
 run them through its normal test command. Do not test a separate model of the
 rules in place of the application. Simulate input and connection changes only
 at the device boundary; observe hero intents, live session state and UI through
